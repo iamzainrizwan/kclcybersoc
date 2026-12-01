@@ -28,6 +28,9 @@
 :root[data-theme="dark"] { color-scheme:dark; --ink:#ededea; --paper:#0c0c0c; --dim:#7d7d79; }
 * { box-sizing:border-box; margin:0; padding:0; }
 html, body { background:var(--paper); color:var(--ink); }
+/* text selection: inverted ink/paper instead of the browser blue; flipped back on already-inverted blocks */
+::selection { background:var(--ink); color:var(--paper); }
+.inv::selection, .inv ::selection, .event::selection, .event ::selection, .ev.upcoming .date::selection, .ev.upcoming .date ::selection, .status .fill::selection, .status .fill ::selection, .btn.solid::selection, .btn.solid ::selection, a.link.hot::selection, a.link.hot ::selection, .run::selection, .run ::selection, .toggle button[aria-pressed="true"]::selection, .toggle button[aria-pressed="true"] ::selection { background:var(--paper); color:var(--ink); }
 body { font-family:'IBM Plex Mono',monospace; font-size:16px; line-height:1.45; min-height:100vh; display:flex; justify-content:center; padding:24px 16px; }
 .win { width:100%; max-width:520px; border:2px solid var(--ink); background:var(--paper); display:flex; flex-direction:column; align-self:flex-start; }
 .chrome { display:flex; align-items:center; gap:10px; height:40px; padding:0 14px; border-bottom:2px solid var(--ink); font-size:14px; }
