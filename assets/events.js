@@ -33,6 +33,7 @@ window.CYBERSOC_EVENTS = [
     start: '2026-12-02T13:00:00+00:00',
     end: '2026-12-02T15:00:00+00:00',
     where: 'bush house (s) 6.03',
+    url: '/log-analysis/',
     blurb: 'investigating logs on windows machines: hands-on practice, plus a live (ethical) demonstration.',
   },
 ];
