@@ -27,6 +27,14 @@ window.CYBERSOC_EVENTS = [
     url: 'https://techsummit.kcltech.co.uk/',
     blurb: 'the acceleration of ai cyber-threats. kcl tech\'s tech summit panel, run with us: speakers from vodafone, negative zero, kcl and westminster.',
   },
+  {
+    name: 'log analysis workshop',
+    kind: 'workshop · blue team',
+    start: '2026-12-02T13:00:00+00:00',
+    end: '2026-12-02T15:00:00+00:00',
+    where: 'bush house (s) 6.03',
+    blurb: 'investigating logs on windows machines: hands-on practice, plus a live (ethical) demonstration.',
+  },
 ];
 
 (function () {
