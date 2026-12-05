@@ -1,9 +1,18 @@
-# kclcybersoc
+<p align="center">
+  <img src="assets/logo.png" width="112" alt="kclcybersoc logo">
+</p>
+
+<h1 align="center">kclcybersoc</h1>
 
 the website for kcl cyber security society, at **[kclcybersoc.org.uk](https://kclcybersoc.org.uk)**.
 
 static html in the society's terminal house style (black on off-white, ibm plex
 mono + jetbrains mono), no build step. hosted on github pages with a custom domain.
+
+<p align="center">
+  <img src=".github/readme/home.png" width="70%" alt="the landing page">
+  <img src=".github/readme/phonelinks.png" width="21%" alt="the /phonelinks page on a phone">
+</p>
 
 - **`/`** &rarr; `index.html`: the landing page (what we do, next event, contact).
 - **`/phonelinks`** &rarr; `phonelinks/index.html`: the link-in-bio page for the
